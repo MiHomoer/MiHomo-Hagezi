@@ -11,6 +11,7 @@ Add appropriate changes to your yaml file. You can choose one from HageziUltimat
 ```
 dns:
   enable: true
+  respect-rules: true
   nameserver-policy:
     'rule-set:HageziProPlus': 'rcode://success'
 
